@@ -1,1 +1,44 @@
+1. Introduction
 
+This project focuses on solving a pathfinding problem using the Breadth-First Search (BFS) algorithm. BFS is widely used in artificial intelligence for searching and navigation problems.
+
+2. Problem Statement
+
+The goal of this project is to find the shortest path from a starting point to a destination in a grid while avoiding obstacles.
+
+3. Real-World Relevance
+
+This problem is similar to real-world applications such as:
+
+GPS navigation systems
+Robot path planning
+Game character movement
+4. Methodology
+
+The grid is represented using a 2D list. BFS is applied using a queue data structure. The algorithm explores all possible directions (up, down, left, right) and tracks visited nodes to avoid repetition.
+
+5. Implementation
+
+The project is implemented in Python using:
+
+deque for queue operations
+set for visited tracking
+list for storing paths
+6. Output
+
+The algorithm successfully finds the shortest path:
+
+[(0,0), (1,0), (1,1), (2,1), (2,2)]
+
+7. Challenges Faced
+Understanding BFS algorithm
+Managing path storage
+Avoiding repeated nodes
+8. Conclusion
+
+BFS is an efficient algorithm for finding the shortest path in an unweighted grid. This project demonstrates its practical application.
+
+9. Learning Outcomes
+Learned BFS algorithm
+Improved Python programming
+Understood pathfinding techniques
