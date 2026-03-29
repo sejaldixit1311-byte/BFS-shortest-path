@@ -33,7 +33,12 @@ Shortest Path: [(0,0), (1,0), (1,1), (2,1), (2,2)]
 - Queue implementation
 - Pathfinding logic
 
+- Screenshot of Program:
 - ![WhatsApp Image 2026-03-28 at 4 17 59 PM](https://github.com/user-attachments/assets/f6213cd3-2e9f-4644-b230-6895b54db1b5)
+
+- Screenshot of output:
+- ![WhatsApp Image 2026-03-28 at 4 19 51 PM](https://github.com/user-attachments/assets/3f390f0d-3f3a-4932-8abf-6f2b88fbf777)
+
 
 
 -
